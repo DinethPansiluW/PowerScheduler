@@ -23,7 +23,7 @@
 
 Power Scheduler is a lightweight Windows desktop utility that runs a selected system action automatically when your timer finishes. You can pick a calendar date and 12-hour clock time or set a simple countdown timer.
 
-The app supports six Windows actions: Shutdown, Restart, Sleep, Hibernate, Log off, and Lock. It opens ready to schedule from your current time, stays accurate in the background, and lets you switch between Light, Dark, and System themes.
+The app supports nine Windows actions: Shutdown, Restart, Sleep, Hibernate, Log off, Lock, Wi-Fi Disconnect, Wi-Fi Connect, and Wi-Fi Toggle. It opens ready to schedule from your current time, stays accurate in the background, and lets you switch between Light, Dark, and System themes.
 
 ## Screenshots
 
@@ -68,7 +68,8 @@ The app supports six Windows actions: Shutdown, Restart, Sleep, Hibernate, Log o
 
 - **Date and Time Mode**: Pick a specific future year, month, day, and 12-hour AM/PM time.
 - **Countdown Mode**: Set hours (0 to 999), minutes, and seconds for a quick timer.
-- **Six System Actions**: Supports Shutdown, Restart, Sleep, Hibernate, Log off, and Lock.
+- **Nine System Actions**: Supports Shutdown, Restart, Sleep, Hibernate, Log off, Lock, Wi-Fi Disconnect, Wi-Fi Connect, and Wi-Fi Toggle.
+- **No-Admin Wi-Fi Control**: Enter a specific Wi-Fi name (SSID) for **Wi-Fi Connect** or **Wi-Fi Toggle**, or leave it blank to connect to a random saved network automatically.
 - **Drift-Free Timing**: Tracks real clock timestamps so the timer stays accurate even when minimized.
 - **Live Controls**: Start, Pause, Resume, or Reset any active timer at any time.
 - **Theme Choices**: Switch between Light, Dark, and System themes from the bottom bar.
